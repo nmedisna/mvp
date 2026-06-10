@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HearU — интерактивная библиотека адаптированных уроков по физике за 8 класс для глухих и слабослышащих учеников. Визуальные схемы, тесты и умный помощник.">
+  <meta name="keywords" content="физика, 8 класс, глухие, слабослышащие, инклюзивное образование, теплопроводность, закон ома, отражение света">
+  
+  <title>HearU — Образовательная платформа для глухих и слабослышащих школьников</title>
+  
+  <!-- Styling Stylesheet Link -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Application Header -->
+  <header id="main-header">
+    <div class="container header-content">
+      <a href="#/" class="logo-group" id="logo-home-link" aria-label="HearU главная страница">
+        <span class="logo-icon">H</span>
+        <span class="logo-text">HearU</span>
+        <span class="grade-badge">8 класс</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Wrapper -->
+  <main id="app">
+    <!-- Pages (Library and Lesson details) are dynamically rendered here by app.js -->
+  </main>
+
+  <!-- Load Database and Logic script files -->
+  <script src="lessons-data.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
